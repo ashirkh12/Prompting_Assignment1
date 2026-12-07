@@ -49,9 +49,8 @@ Model replies might differ slightly between runs even at temperature 0. The save
     data/texts/   abstracts fetched from arXiv
     prompts/      the two prompts and the conflict-type definitions
     src/          fetch_texts.py, run_experiment.py, evaluate.py, llm.py
-    outputs/      model outputs, one folder per model
+    outputs/      model outputs (one JSON file per pair and strategy)
     results/      manual scores, review file and results table
+    Report/       the two-page report (PDF)
 
-## AI tools used
 
-I used Claude for writing the Python scirpt and fixing errors in it, helping me understand the two TVQA papers in Pair 1, the pair I knew the least, polish only the wording of the explanation of gold-label JSON files, and suggesting which free open-source model to test, which led me to gpt-oss-120b on Groq.
