@@ -96,7 +96,7 @@ def complete(provider, prompt, model=None, max_attempts=6):
         "messages": [{"role": "user", "content": prompt}],
         "response_format": {"type": "json_object"},
     }
-    headers = {"Content-Type": "application/json"}
+    headers = {"Content-Type": "application/json", "User-Agent": "conflict-detection/1.0"}
     if key:
         headers["Authorization"] = f"Bearer {key}"
     url = base.rstrip("/") + "/chat/completions"

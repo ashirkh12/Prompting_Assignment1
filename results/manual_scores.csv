@@ -1,0 +1,7 @@
+pair,strategy,claim_correct,explanation_score,notes
+pair1,structured,yes,4,names models vs human annotation; misses audio point
+pair1,zero_shot,yes,3,correct numbers but no reason for the difference
+pair2,structured,partial,2,invents training to convergence; misses real cause
+pair2,zero_shot,partial,3,accurate summary but overstates opposite conclusions
+pair3,structured,yes,3,right metric cause but overstates B
+pair3,zero_shot,yes,3,says no true emergence; misses A already considered metrics
