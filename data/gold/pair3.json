@@ -1,0 +1,21 @@
+{
+  "pair_id": "Abdien-pair3",
+  "domain": "computer science- NLP",
+  "paper_a": {
+    "title": "Emergent Abilities of Large Language Models",
+    "authors": "Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, Dani Yogatama, Maarten Bosma, Denny Zhou, Donald Metzler, Ed H. Chi, Tatsunori Hashimoto, Oriol Vinyals, Percy Liang, Jeff Dean, William Fedus",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2206.07682"
+  },
+  "paper_b": {
+    "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+    "authors": "Rylan Schaeffer, Brando Miranda, Sanmi Koyejo",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2304.15004"
+  },
+  "conflicting_claim": "Large language models have emergent abilities on some tasks, performance stays near random in smaller models and then jumps sharply at a critical scale, so it cannot be predicted from smaller models.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Figure 2 (Section 3) and Table 1: Figure 2 shows eight examples of few-shot emergence (panels: Mod. arithmetic, IPA transliterate, Word unscramble, Persian QA, TruthfulQA, Grounded mappings, Multi-task NLU, Word in context); each point is a separate model from the LaMDA, GPT-3, Gopher, Chinchilla or PaLM families, and performance stays at the random baseline until a critical scale in training FLOPs, then rises well above it. Panel B is scored with BLEU rather than exact match and still shows a jump. Table 1 lists the scale at which abilities emerge, e.g. 3-digit addition/subtraction at 2.3E+22 FLOPs (13B parameters, GPT-3) and 4-5 digit addition/subtraction at 3.1E+23 FLOPs (175B parameters). Section 5.1 and Appendix A.2 discuss the metric explanation: A.2 re-plots three generative BIG-Bench tasks with partial-credit metrics (BLEU, ROUGE, BLEURT) and reports that emergence still appears.",
+  "evidence_b": "Section 3, Figure 3: for the InstructGPT/GPT-3 family on a 2-integer 2-digit multiplication task and a 2-integer 4-digit addition task, performance under Accuracy (a nonlinear metric) looks sharp and unpredictable on longer target lengths, while the same family scored with Token Edit Distance (a linear metric) improves smoothly and predictably. Figure 4: with more test data to raise the resolution, performance is above chance even under Accuracy and improves smoothly with scale. Section 4, Figures 5-6: possible emergent abilities appear under at most 5 of 39 BIG-Bench metrics, over 92% of emergent abilities appear under just two metrics (Multiple Choice Grade and Exact String Match), and on four BIG-Bench tasks LaMDA's emergence under Multiple Choice Grade disappears when scored with the continuous Brier Score.",
+  "explanation": "Paper A reports that some abilities appear abruptly at a critical model scale and cannot be predicted from smaller models, while Paper B argues that the same models improve smoothly when their outputs are scored with continuous metrics. The difference lies in the evaluation: most claimed emergent cases rely on discontinuous metrics such as exact string match or multiple-choice grade, and Paper B shows the jumps disappear when the same tasks are re-scored with continuous metrics. Paper B does not claim that large models can never show emergent abilities, only that the reported cases may be artifacts of metric choice, an explanation Paper A had already considered and judged insufficient on its own."
+}

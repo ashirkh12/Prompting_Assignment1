@@ -1,0 +1,21 @@
+{
+  "pair_id": "Abdien-pair2",
+  "domain": "computer science- NLP",
+  "paper_a": {
+    "title": "Scaling Laws for Neural Language Models",
+    "authors": "Jared Kaplan, Sam McCandlish, Tom Henighan, et al.",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/2001.08361"
+  },
+  "paper_b": {
+    "title": "Training Compute-Optimal Large Language Models",
+    "authors": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al.",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2203.15556"
+  },
+  "conflicting_claim": "When compute increases, model size should grow much faster than training data.",
+  "conflict_type": "effect_size_disagreement",
+  "evidence_a": "Section 6, Equation 6.1 and Figure 14 : optimal model size grows as C^0.73, so 10x more compute means about 5x more parameters but only about 2x more data.",
+  "evidence_b": "Table 2: three methods give exponents of 0.46-0.50 for model size and 0.50-0.54 for data, so both grow at roughly the same rate, unlike Kaplan's 0.73 and 0.27.",
+  "explanation": "Kaplan et al. conclude that most extra compute should go into making the model bigger, with training data growing more slowly, while Hoffmann et al. conclude that model size and training data should grow at roughly the same rate. Hoffmann et al. explain the difference by pointing to Kaplan's setup: all models used a fixed number of training tokens and the same learning-rate schedule, which made models that saw less data look worse than they really were and so understated the value of more data. Kaplan's runs were also mostly smaller models, many under 100 million parameters, whereas most of Hoffmann's had over 500 million and went up to 16 billion."
+}

@@ -1,0 +1,33 @@
+You are helping to detect conflicts between scientific papers.
+
+Below are the abstracts of two papers, Paper A and Paper B. They address the same research question but may reach different conclusions. Base your answer only on the two abstracts.
+
+Allowed values for conflict_type:
+{CONFLICT_TYPES}
+
+Paper A abstract:
+{ABSTRACT_A}
+
+Paper B abstract:
+{ABSTRACT_B}
+
+Work through these steps and record them in the JSON:
+1. For each paper, extract its main claim, its method or setup, its data, and its key result.
+2. Compare the two papers. What exactly do they disagree on? Which differences in claim, method, data, or definitions could explain the disagreement? Do not treat every difference as a direct contradiction.
+3. Using the comparison, state the conflicting claim, choose the single best conflict type, and explain.
+
+Return only a JSON object with these keys, in this order:
+{
+  "comparison": {
+    "paper_a": {"claim": "...", "method": "...", "data": "...", "key_result": "..."},
+    "paper_b": {"claim": "...", "method": "...", "data": "...", "key_result": "..."},
+    "difference": "..."
+  },
+  "conflicting_claim": "...",
+  "conflict_type": "...",
+  "explanation": "..."
+}
+
+- conflicting_claim: the main claim on which the papers disagree, in one sentence.
+- conflict_type: exactly one of the allowed values above.
+- explanation: two to four sentences explaining the disagreement.

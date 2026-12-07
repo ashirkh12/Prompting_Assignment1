@@ -1,0 +1,21 @@
+{
+  "pair_id": "Abdien-pair1",
+  "domain": "computer science-computer vision and nlp",
+  "paper_a": {
+    "title": "On Modality Bias in the TVQA Dataset",
+    "authors": "Thomas Winterbottom, Sarah Xiao, Alistair McLean, Noura Al Moubayed",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/2012.10210"
+  },
+  "paper_b": {
+    "title": "Read, Look or Listen? What's Needed for Solving a Multimodal Dataset",
+    "authors": "Netta Madvil, Yonatan Bitton, Roy Schwartz",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2307.04532"
+  },
+  "conflicting_claim": "TVQA is substantially biased toward the subtitle modality.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 4.1, Table 1(a): with BERT, validation accuracy is 68.30% with subtitles only, 44.61% with video only (VIR) and 71.80% with both (SVIR). Video only beats random guessing (20%), but adding video to subtitles raises accuracy by only 3.5 percentage points.",
+  "evidence_b": "Section 3.2, Figure 3(a): on the validation set, 63% of questions are solvable from image alone, 61% from text alone and 62% from audio alone; only about 1% require two or more modalities. The labels come from human annotation of 650 validation examples, extended to the whole validation set by classifiers.",
+  "explanation": "Paper A finds that models do much better with subtitles than with video and concludes that TVQA is biased toward text, while Paper B finds that image, text and audio each solve a similar share of questions. The difference may come from the method: Paper A measures what trained models achieve with each input, whereas Paper B estimates what humans can solve from each modality. Paper B also treats audio as a separate modality, although it shares much of the spoken content with the subtitles."
+}

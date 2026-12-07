@@ -1,0 +1,19 @@
+You are helping to detect conflicts between scientific papers.
+
+Below are the abstracts of two papers, Paper A and Paper B. They address the same research question but may reach different conclusions. Identify the main claim on which the two papers disagree and classify the type of disagreement. Base your answer only on the two abstracts.
+
+Allowed values for conflict_type:
+{CONFLICT_TYPES}
+
+Paper A abstract:
+{ABSTRACT_A}
+
+Paper B abstract:
+{ABSTRACT_B}
+
+Return only a JSON object with exactly these keys:
+{"conflicting_claim": "...", "conflict_type": "...", "explanation": "..."}
+
+- conflicting_claim: the main claim on which the papers disagree, in one sentence.
+- conflict_type: exactly one of the allowed values above.
+- explanation: two to four sentences explaining the disagreement.
